@@ -1457,7 +1457,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -1503,6 +1504,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -1552,6 +1562,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -1595,7 +1614,8 @@
       ],
       "output": [
         "text",
-        "image"
+        "image",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -1642,6 +1662,15 @@
             }
           ]
         },
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -1681,7 +1710,8 @@
       ],
       "output": [
         "text",
-        "image"
+        "image",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -1728,6 +1758,15 @@
             }
           ]
         },
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -1767,7 +1806,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -1813,6 +1853,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -1862,6 +1911,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -2042,7 +2100,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2108,6 +2167,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2182,6 +2250,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -2228,7 +2305,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2274,6 +2352,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2323,6 +2410,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -2427,7 +2523,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2473,6 +2570,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2522,6 +2628,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -2562,7 +2677,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2608,6 +2724,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2657,6 +2782,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.056",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -2803,7 +2937,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2849,6 +2984,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2887,7 +3031,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -2938,6 +3083,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -2976,7 +3130,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -3027,6 +3182,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -3065,7 +3229,8 @@
         "video"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -3116,6 +3281,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.056",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -3129,6 +3303,86 @@
     "data_retention": "zero",
     "data_retention_by_surface": {
       "chat-completions": "zero"
+    }
+  },
+  {
+    "premium_output_modalities": [],
+    "id": "google/gemini-decision-2",
+    "object": "model",
+    "created": 1797379200,
+    "released": 1797292800,
+    "expiration_date": null,
+    "deprecated": false,
+    "replaced_by": null,
+    "owned_by": "google",
+    "name": "Gemini Decision 2 (Preview)",
+    "description": "Classify support calls, check PDFs against a rubric, or route requests without generating text. Send 1–1,000 yes/no, choice, or score questions with shared input to /v1/systemone. Use text or inline base64 images, audio, video, or PDFs (16 MiB total JSON including base64). Returns probabilities.",
+    "context_window": 262144,
+    "max_tokens": 0,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "supported_surfaces": [
+      "systemone"
+    ],
+    "pricing": {
+      "cost_currency": "credits",
+      "input": {
+        "audio": {
+          "tiers": [
+            {
+              "cost": "0.0000004",
+              "min": 0
+            }
+          ]
+        },
+        "image": {
+          "tiers": [
+            {
+              "cost": "0.0000004",
+              "min": 0
+            }
+          ]
+        },
+        "text": {
+          "tiers": [
+            {
+              "cost": "0.0000004",
+              "min": 0
+            }
+          ]
+        },
+        "video": {
+          "tiers": [
+            {
+              "cost": "0.0000004",
+              "min": 0
+            }
+          ]
+        }
+      },
+      "output": {
+        "text": {
+          "tiers": [
+            {
+              "cost": "0",
+              "min": 0
+            }
+          ]
+        }
+      }
+    },
+    "data_retention": "provider_retained",
+    "data_retention_by_surface": {
+      "systemone": "provider_retained"
     }
   },
   {
@@ -3739,7 +3993,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -3770,6 +4025,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -3986,7 +4250,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4017,6 +4282,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4050,6 +4324,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4089,7 +4372,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4130,6 +4414,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4168,6 +4461,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4207,7 +4509,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4238,6 +4541,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4271,6 +4583,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4310,7 +4631,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4341,6 +4663,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4378,7 +4709,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4418,6 +4750,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4461,7 +4802,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4502,6 +4844,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4540,6 +4891,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4579,7 +4939,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4619,6 +4980,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4660,7 +5030,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4701,6 +5072,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4749,6 +5129,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4795,7 +5184,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4836,6 +5226,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -4884,6 +5283,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -4928,7 +5336,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -4969,6 +5378,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5017,6 +5435,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5063,7 +5490,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5117,6 +5545,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5178,6 +5615,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5222,7 +5668,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5263,6 +5710,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5311,6 +5767,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5355,7 +5820,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5396,6 +5862,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5444,6 +5919,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5488,7 +5972,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5542,6 +6027,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5603,6 +6097,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5647,7 +6150,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5714,6 +6218,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5788,6 +6301,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -5832,7 +6354,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -5899,6 +6422,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -5973,6 +6505,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -6017,7 +6558,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -6084,6 +6626,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -6158,6 +6709,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
@@ -6202,7 +6762,8 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "search"
       ]
     },
     "supported_surfaces": [
@@ -6269,6 +6830,15 @@
         }
       },
       "output": {
+        "search": {
+          "tiers": [
+            {
+              "cost": "0.04",
+              "min": 0
+            }
+          ],
+          "unit": "request"
+        },
         "text": {
           "tiers": [
             {
@@ -6343,6 +6913,15 @@
             }
           },
           "output": {
+            "search": {
+              "tiers": [
+                {
+                  "cost": "0.04",
+                  "min": 0
+                }
+              ],
+              "unit": "request"
+            },
             "text": {
               "tiers": [
                 {
