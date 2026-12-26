@@ -2994,7 +2994,36 @@ const GPT_6_3_ASTRA = {
     OpenAIMetadataOptions
 >
 
+const GPT_6_2_CYBER = {
+  name: 'gpt-6.2-cyber',
+  context_window: 1_050_000,
+  max_output_tokens: 128_000,
+  supports: {
+    input: ['text'],
+    output: ['text'],
+    endpoints: ['chat', 'chat-completions'],
+    features: ['streaming', 'structured_outputs'],
+    tools: [],
+  },
+  pricing: {
+    input: {
+      normal: 40,
+      cached: 2,
+    },
+    output: {
+      normal: 200,
+    },
+  },
+} as const satisfies ModelMeta<
+  OpenAIBaseOptions &
+    OpenAIStructuredOutputOptions &
+    OpenAIToolsOptions &
+    OpenAIStreamingOptions &
+    OpenAIMetadataOptions
+>
+
 export const OPENAI_CHAT_MODELS = [
+  GPT_6_2_CYBER.name,
   GPT_5_6_CYBER.name,
   GPT_6_2_ASTRA.name,
   GPT_6_2_ASTRA_PRO.name,
@@ -3491,6 +3520,11 @@ export type OpenAIChatModelProviderOptionsByName = {
     OpenAIToolsOptions &
     OpenAIStreamingOptions &
     OpenAIMetadataOptions
+  [GPT_6_2_CYBER.name]: OpenAIBaseOptions &
+    OpenAIStructuredOutputOptions &
+    OpenAIToolsOptions &
+    OpenAIStreamingOptions &
+    OpenAIMetadataOptions
 }
 
 /**
@@ -3557,6 +3591,7 @@ export type OpenAIChatModelToolCapabilitiesByName = {
   [GPT_6_2_SOL.name]: typeof GPT_6_2_SOL.supports.tools
   [GPT_6_2_SOL_PRO.name]: typeof GPT_6_2_SOL_PRO.supports.tools
   [GPT_6_3_ASTRA.name]: typeof GPT_6_3_ASTRA.supports.tools
+  [GPT_6_2_CYBER.name]: typeof GPT_6_2_CYBER.supports.tools
 }
 
 /**
@@ -3635,6 +3670,7 @@ export type OpenAIModelInputModalitiesByName = {
   [GPT_6_2_SOL.name]: typeof GPT_6_2_SOL.supports.input
   [GPT_6_2_SOL_PRO.name]: typeof GPT_6_2_SOL_PRO.supports.input
   [GPT_6_3_ASTRA.name]: typeof GPT_6_3_ASTRA.supports.input
+  [GPT_6_2_CYBER.name]: typeof GPT_6_2_CYBER.supports.input
 }
 
 /**
@@ -3706,6 +3742,7 @@ export const OPENAI_MODEL_INPUT_MODALITIES: Readonly<
   [GPT_6_2_SOL.name]: GPT_6_2_SOL.supports.input,
   [GPT_6_2_SOL_PRO.name]: GPT_6_2_SOL_PRO.supports.input,
   [GPT_6_3_ASTRA.name]: GPT_6_3_ASTRA.supports.input,
+  [GPT_6_2_CYBER.name]: GPT_6_2_CYBER.supports.input,
 } satisfies OpenAIModelInputModalitiesByName
 
 // Reasoning
